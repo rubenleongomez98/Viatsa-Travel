@@ -3,8 +3,14 @@
     { "source": "/aventuras", "destination": "/aventuras.html" },
     { "source": "/experiencias", "destination": "/experiencias.html" },
     { "source": "/viajes-a-medida", "destination": "/viajes-a-medida.html" },
+    { "source": "/terminos-y-condiciones", "destination": "/terminos.html" },
+    { "source": "/terminos", "destination": "/terminos.html" },
     { "source": "/aventuras/perla-del-sur", "destination": "/aventuras/perla-del-sur/index.html" },
     { "source": "/aventuras/vuelta-a-la-isla", "destination": "/aventuras/vuelta-a-la-isla/index.html" },
     { "source": "/aventuras/entre-cascadas-y-palmeras", "destination": "/aventuras/entre-cascadas-y-palmeras/index.html" }
+  ],
+  "redirects": [
+    { "source": "/clausula-de-responsabilidad", "destination": "/terminos-y-condiciones#parte-ii", "permanent": false },
+    { "source": "/clausula", "destination": "/terminos-y-condiciones#parte-ii", "permanent": false }
   ]
 }
